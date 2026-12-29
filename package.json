@@ -1,0 +1,32 @@
+{
+  "name": "promptshield",
+  "version": "1.0.0",
+  "description": "Offline, defensive AI red teaming and LLM robustness evaluation suite",
+  "license": "MIT",
+  "bin": {
+    "promptshield": "dist/cli.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.test.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "cli": "node dist/cli.js"
+  },
+  "keywords": [
+    "ai-safety",
+    "llm-evaluation",
+    "red-teaming",
+    "prompt-injection",
+    "offline",
+    "defensive-security"
+  ],
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "~5.9.3",
+    "vitest": "^3.2.4"
+  }
+}
